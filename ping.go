@@ -3,7 +3,7 @@ package litenetlib
 import (
 	"context"
 
-	"github.com/RedLaderDev/go-litenetlib/internal/protocol"
+	"github.com/HonLaderDev/go-litenetlib/internal/protocol"
 )
 
 func (d Dialer) pingContext(ctx context.Context, address string, data []byte) ([]byte, error) {

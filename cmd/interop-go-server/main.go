@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	litenetlib "github.com/RedLaderDev/go-litenetlib"
+	litenetlib "github.com/HonLaderDev/go-litenetlib"
 )
 
 type scenario struct {

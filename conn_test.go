@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/RedLaderDev/go-litenetlib/internal/protocol"
+	"github.com/HonLaderDev/go-litenetlib/internal/protocol"
 )
 
 func TestDialListenReadWrite(t *testing.T) {

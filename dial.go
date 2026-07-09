@@ -8,7 +8,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/RedLaderDev/go-litenetlib/internal/protocol"
+	"github.com/HonLaderDev/go-litenetlib/internal/protocol"
 )
 
 // UpstreamDialer is an interface for anything compatible with net.Dialer.
